@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Highland Park Benevolent Police Association</title>
+  <style>
+    :root {
+      --primary: #0b2a4a;
+      --secondary: #c9a23f;
+      --light: #f4f6f8;
+      --dark: #1b1b1b;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+      color: var(--dark);
+      background-color: var(--light);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 1.5rem 1rem;
+    }
+
+    header .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.6rem;
+      letter-spacing: 0.5px;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(11,42,74,0.85), rgba(11,42,74,0.85)), url('https://via.placeholder.com/1600x600') center/cover no-repeat;
+      color: #ffffff;
+      padding: 4rem 1rem;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 2.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      max-width: 800px;
+      margin: 0 auto 2rem auto;
+      font-size: 1.1rem;
+    }
+
+    .hero .cta {
+      display: inline-block;
+      background: var(--secondary);
+      color: #000000;
+      padding: 0.75rem 1.5rem;
+      border-radius: 4px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .hero .cta:hover {
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 3rem 1rem;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    section h3 {
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+      color: var(--primary);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 6px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    .card h4 {
+      margin-top: 0;
+      color: var(--primary);
+    }
+
+    footer {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 2rem 1rem;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    footer p {
+      margin: 0.5rem 0;
+    }
+
+    @media (max-width: 768px) {
+      header .container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav {
+        margin-top: 1rem;
+      }
+
+      nav a {
+        margin-left: 0;
+        margin-right: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1>Highland Park Benevolent Police Association</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#mission">Mission</a>
+        <a href="#community">Community</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Serving Those Who Serve Our Community</h2>
+    <p>
+      The Highland Park Benevolent Police Association is dedicated to supporting
+      our officers, strengthening community relationships, and promoting public safety
+      through service, charity, and professionalism.
+    </p>
+    <a href="#contact" class="cta">Get Involved</a>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h3>About the Association</h3>
+      <p>
+        The Highland Park Benevolent Police Association (HPBPA) is a member-supported
+        organization committed to the welfare of active and retired law enforcement officers.
+        We advocate for our members while fostering trust, transparency, and cooperation
+        within the Highland Park community.
+      </p>
+    </div>
+  </section>
+
+  <section id="mission" style="background:#ffffff;">
+    <div class="container">
+      <h3>Our Mission</h3>
+      <div class="grid">
+        <div class="card">
+          <h4>Officer Support</h4>
+          <p>
+            Provide assistance, resources, and advocacy for officers and their families
+            during times of need.
+          </p>
+        </div>
+        <div class="card">
+          <h4>Community Engagement</h4>
+          <p>
+            Strengthen positive relationships between law enforcement and the residents
+            we serve through outreach and education.
+          </p>
+        </div>
+        <div class="card">
+          <h4>Professional Integrity</h4>
+          <p>
+            Uphold the highest standards of ethics, accountability, and professionalism
+            in policing.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="container">
+      <h3>Community Involvement</h3>
+      <p>
+        HPBPA actively participates in charitable events, youth programs, and community
+        initiatives designed to promote safety, understanding, and mutual respect.
+        Our members believe that effective policing begins with strong community partnerships.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact" style="background:#ffffff;">
+    <div class="container">
+      <h3>Contact Us</h3>
+      <p>
+        For general inquiries, community partnerships, or support opportunities, please
+        contact the Highland Park Benevolent Police Association.
+      </p>
+      <p>
+        <strong>Email:</strong> info@hpbpa.org<br />
+        <strong>Mailing Address:</strong> Highland Park, Illinois
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Highland Park Benevolent Police Association</p>
+    <p>All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
